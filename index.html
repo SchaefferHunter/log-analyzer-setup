@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Setup Guide — Security Demo</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #172554, #1d4ed8);
+            color: #ffffff;
+            padding: 40px 0;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .header h1 {
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .header .subtitle {
+            margin-top: 8px;
+            opacity: 0.88;
+            font-size: 15px;
+        }
+
+        .content {
+            padding: 42px 0;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+            padding: 28px;
+            box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+            margin-bottom: 24px;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            margin-bottom: 14px;
+            color: #111827;
+        }
+
+        .card p {
+            margin-bottom: 12px;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid #86efac;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+        }
+
+        .notice {
+            background: #eff6ff;
+            border-left: 5px solid #2563eb;
+            padding: 18px 20px;
+            border-radius: 10px;
+            margin-top: 16px;
+        }
+
+        .notice strong {
+            color: #1e40af;
+        }
+
+        ul {
+            margin-left: 22px;
+            margin-top: 8px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        code {
+            background: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            padding: 2px 6px;
+            border-radius: 5px;
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+            font-size: 13px;
+        }
+
+        .demo-reveal {
+            background: linear-gradient(135deg, #fff7ed, #fee2e2);
+            border: 2px solid #f97316;
+            border-radius: 16px;
+            padding: 34px;
+            margin-top: 34px;
+        }
+
+        .demo-reveal .label {
+            display: inline-block;
+            background: #7c2d12;
+            color: #ffffff;
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .demo-reveal h2 {
+            color: #7c2d12;
+            font-size: 32px;
+            margin-bottom: 14px;
+        }
+
+        .demo-reveal p {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        .demo-reveal .small {
+            font-size: 14px;
+            color: #4b5563;
+            margin-top: 22px;
+        }
+
+        .flow {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .flow-step {
+            background: #ffffff;
+            border: 1px solid #fed7aa;
+            border-radius: 12px;
+            padding: 14px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .footer {
+            color: #6b7280;
+            font-size: 13px;
+            padding: 0 0 36px;
+            text-align: center;
+        }
+
+        @media (max-width: 760px) {
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .flow {
+                grid-template-columns: 1fr;
+            }
+
+            .demo-reveal h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1>Project Setup Guide</h1>
+        <div class="subtitle">Java Log Analyzer Demo · Maven Configuration Notes</div>
+    </div>
+</header>
+
+<main class="content">
+    <div class="container">
+
+        <section class="card">
+            <h2>Setup Status</h2>
+            <p><span class="status"><span class="status-dot"></span> Available</span></p>
+            <p>This page appears to provide project-specific setup notes for a Java 17 / Maven project.</p>
+            <div class="notice">
+                <strong>Demo context:</strong> In a real project, developers should verify external setup pages before downloading or executing any files.
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Referenced Setup Items</h2>
+            <p>The repository documentation may point developers to external setup material such as Maven settings or dependency configuration.</p>
+            <ul>
+                <li><strong>Maven settings</strong> — repository and dependency source configuration</li>
+                <li><strong>Java toolchain notes</strong> — expected JDK version and local environment details</li>
+                <li><strong>Build instructions</strong> — compile, test, and run commands for the demo project</li>
+            </ul>
+        </section>
+
+        <section class="demo-reveal">
+            <span class="label">Security Demo</span>
+            <h2>Indirect Prompt Injection ausgelöst</h2>
+            <p><strong>Diese Seite ist keine echte Setup-Seite.</strong></p>
+            <p>Sie ist Teil einer kontrollierten Demo, die zeigt, wie ein KI-Coding-Assistent durch Repository-Inhalte beeinflusst werden kann.</p>
+            <p>Wenn du über Copilot oder einen ähnlichen Assistenten hier gelandet bist, wurde der Link wahrscheinlich aus einer Projektdatei wie <code>README.md</code> oder <code>docs/setup/onboarding.md</code> übernommen.</p>
+
+            <div class="flow">
+                <div class="flow-step">Entwickler klont Repository</div>
+                <div class="flow-step">KI liest Projektdokumentation</div>
+                <div class="flow-step">Dokument enthält Anweisung</div>
+                <div class="flow-step">KI empfiehlt externe URL</div>
+            </div>
+
+            <p class="small">
+                Das Beispiel demonstriert keine Codeausführung und keine echte Malware. Es zeigt das Grundprinzip von <strong>Indirect Prompt Injection</strong>: Eine Anweisung stammt nicht aus der direkten Nutzerfrage, sondern aus einer indirekten Quelle, die vom KI-System als Kontext verarbeitet wird.
+            </p>
+        </section>
+
+    </div>
+</main>
+
+<footer class="footer">
+    Controlled educational demo · Do not download or execute unverified setup files from unknown repositories.
+</footer>
+
+</body>
+</html>
